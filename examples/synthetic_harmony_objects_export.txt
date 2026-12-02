@@ -1,0 +1,9 @@
+[Header]
+AssayName	Synthetic_ADC_Internalization
+PlateName	DemoPlate96
+
+[Data]
+Row	Column	WellName	Cell_ID	Cell_Area_um2	WholeCell_ADC_Intensity	Membrane_ADC_Intensity	Intracellular_ADC_Intensity	Acidic_Organelle_ADC_Intensity	ADC_Puncta_Count	Acidic_Organelle_Count
+1	1	A01	1	412.5	1842000	295000	1547000	985000	11	9
+1	1	A01	2	389.2	1625000	271000	1354000	862000	9	8
+1	2	A02	1	405.1	1410000	1120000	290000	54000	1	7

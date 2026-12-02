@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+local-engine/.venv/
+local-engine/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Builds
+dist/
+build/
+*.tsbuildinfo
+
+# Local data & proprietary microscopy outputs
+*.nd2
+*.czi
+*.lif
+*.ims
+*.ilp
+*.h5
+*.hdf5
+*.onnx
+*.pth
+*.pt
+*.ckpt
+local-data/
+.env
+.env.local
+.DS_Store
+Thumbs.db

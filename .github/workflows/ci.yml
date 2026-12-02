@@ -1,0 +1,93 @@
+name: CI & Verified Build — ADC Trafficking Studio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      deploy_pages:
+        description: 'Deploy static build to GitHub Pages (only when authorized for this repository)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  frontend-and-scientific-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - name: Install dependencies
+        run: npm ci
+      - name: Production dependency vulnerability audit
+        run: npm audit --omit=dev
+      - name: TypeScript typecheck
+        run: npm run typecheck
+      - name: Run unit, integration & scientific validation suite
+        run: npm run test
+      - name: Build production static bundle (GitHub Pages base path)
+        env:
+          VITE_BASE_PATH: /adc-trafficking-studio/
+        run: npm run build
+      - name: Upload static production artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  python-reference-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install core local-engine reference dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy scipy scikit-image tifffile pytest
+      - name: Run Python reference & 3D volumetric tests
+        run: pytest -v tests/python/test_local_engine.py
+
+  browser-e2e-production:
+    needs: frontend-and-scientific-tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Node deps and build static offline bundle
+        run: |
+          npm ci
+          npm run build
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+      - name: Run headless Chromium E2E test against production build
+        run: python tests/e2e/test_production_browser.py
+
+  deploy-pages:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.deploy_pages == 'true'
+    needs: [frontend-and-scientific-tests, python-reference-tests, browser-e2e-production]
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages (explicitly triggered only)
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,79 @@
+Well,CellLine,Compound,ADC_ID,Concentration,Unit,TimeMin,BioRep,TechRep,ControlType
+A01,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,0.01,nM,120,1,1,sample
+A02,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,0.1,nM,120,1,1,sample
+A03,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,1,nM,120,1,1,sample
+A04,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,10,nM,120,1,1,sample
+A05,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,100,nM,120,1,1,sample
+A06,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,1000,nM,120,1,1,sample
+A07,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,5,1,1,sample
+A08,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,15,1,1,sample
+A09,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,30,1,1,sample
+A10,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,60,1,1,sample
+A11,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,120,1,1,sample
+A12,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,240,1,1,sample
+B01,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,0.01,nM,120,2,1,sample
+B02,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,0.1,nM,120,2,1,sample
+B03,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,1,nM,120,2,1,sample
+B04,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,10,nM,120,2,1,sample
+B05,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,100,nM,120,2,1,sample
+B06,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,1000,nM,120,2,1,sample
+B07,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,5,2,1,sample
+B08,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,15,2,1,sample
+B09,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,30,2,1,sample
+B10,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,60,2,1,sample
+B11,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,120,2,1,sample
+B12,SK-BR-3 (HER2+),ADC-FastInt-01,ADC-FastInt-01,25,nM,240,2,1,sample
+C01,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,0.01,nM,120,1,1,sample
+C02,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,0.1,nM,120,1,1,sample
+C03,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,1,nM,120,1,1,sample
+C04,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,10,nM,120,1,1,sample
+C05,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,100,nM,120,1,1,sample
+C06,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,1000,nM,120,1,1,sample
+C07,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,5,1,1,sample
+C08,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,15,1,1,sample
+C09,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,30,1,1,sample
+C10,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,60,1,1,sample
+C11,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,120,1,1,sample
+C12,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,240,1,1,sample
+D01,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,0.01,nM,120,2,1,sample
+D02,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,0.1,nM,120,2,1,sample
+D03,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,1,nM,120,2,1,sample
+D04,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,10,nM,120,2,1,sample
+D05,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,100,nM,120,2,1,sample
+D06,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,1000,nM,120,2,1,sample
+D07,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,5,2,1,sample
+D08,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,15,2,1,sample
+D09,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,30,2,1,sample
+D10,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,60,2,1,sample
+D11,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,120,2,1,sample
+D12,SK-BR-3 (HER2+),ADC-ModInt-02,ADC-ModInt-02,25,nM,240,2,1,sample
+E01,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,0.01,nM,120,1,1,sample
+E02,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,0.1,nM,120,1,1,sample
+E03,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,1,nM,120,1,1,sample
+E04,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,10,nM,120,1,1,sample
+E05,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,100,nM,120,1,1,sample
+E06,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,1000,nM,120,1,1,sample
+E07,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,5,1,1,sample
+E08,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,15,1,1,sample
+E09,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,30,1,1,sample
+E10,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,60,1,1,sample
+E11,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,120,1,1,sample
+E12,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,240,1,1,sample
+F01,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,0.01,nM,120,2,1,sample
+F02,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,0.1,nM,120,2,1,sample
+F03,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,1,nM,120,2,1,sample
+F04,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,10,nM,120,2,1,sample
+F05,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,100,nM,120,2,1,sample
+F06,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,1000,nM,120,2,1,sample
+F07,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,5,2,1,sample
+F08,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,15,2,1,sample
+F09,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,30,2,1,sample
+F10,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,60,2,1,sample
+F11,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,120,2,1,sample
+F12,SK-BR-3 (HER2+),mAb-NonInt-03,mAb-NonInt-03,25,nM,240,2,1,sample
+G01,SK-BR-3 (HER2+),No ADC Control,no_adc,0,nM,120,1,2,no_adc
+G02,SK-BR-3 (HER2+),No ADC Control,no_adc,0,nM,120,1,1,no_adc
+G03,SK-BR-3 (HER2+),Isotype IgG,nonbinding_ab,25,nM,120,1,2,nonbinding_ab
+G04,SK-BR-3 (HER2+),Isotype IgG,nonbinding_ab,25,nM,120,1,1,nonbinding_ab
+G05,SK-BR-3 (HER2+),4°C Surface Ref,surface_ref,25,nM,120,1,2,surface_ref
+G06,SK-BR-3 (HER2+),37°C Internalization Ref,internalization_ref,25,nM,120,1,1,internalization_ref
